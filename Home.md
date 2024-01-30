@@ -1,3 +1,5 @@
+
+![Assembly](https://github.com/Venpadhumam/softdoc-files/assets/158034491/0836354f-955c-422b-9bbf-d1e1939c3c5a)
 # Heading 1
 Here is my text.
 | Information type | Description |
@@ -11,3 +13,4 @@ Here is my text.
 ### Heading 3
 
 Welcome to the softdoc-files wiki!
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
